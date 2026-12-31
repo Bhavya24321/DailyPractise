@@ -1,0 +1,38 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  font-family: Arial, sans-serif;
+  background: #eef2ff;
+  color: #1f2937;
+}
+
+main {
+  width: min(360px, 85%);
+  padding: 28px;
+  text-align: center;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px #1f293733;
+}
+
+input,
+button {
+  padding: 10px 12px;
+  margin: 6px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  border: 0;
+  background: #4f46e5;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4338ca;
+}
