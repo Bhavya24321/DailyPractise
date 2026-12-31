@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="student-dashboard.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">Campus<span>Track</span></a>
+    <div class="profile">
+      <div class="avatar">BS</div>
+      <div>
+        <strong>Bhavya Sree</strong>
+        <small>Computer Science · Year 2</small>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">STUDENT OVERVIEW</p>
+        <h1>Good morning, Bhavya <span>✦</span></h1>
+        <p>Here’s a quick look at how your semester is going.</p>
+      </div>
+      <div class="term-pill">📅 &nbsp; Spring Semester 2026</div>
+    </section>
+
+    <section class="stats" aria-label="Academic summary">
+      <article class="stat-card cgpa-card">
+        <div class="card-heading">
+          <span class="icon purple">✦</span>
+          <span>Current CGPA</span>
+          <span class="trend">↗ 0.2</span>
+        </div>
+        <div class="big-number">8.72<span class="out-of"> / 10</span></div>
+        <div class="progress-track"><span class="progress purple-fill" style="width: 87.2%"></span></div>
+        <p class="muted">Excellent work—keep it up!</p>
+      </article>
+
+      <article class="stat-card">
+        <div class="card-heading">
+          <span class="icon green">✓</span>
+          <span>Attendance</span>
+          <span class="trend">Good</span>
+        </div>
+        <div class="big-number">92<span class="out-of">%</span></div>
+        <div class="progress-track"><span class="progress green-fill" style="width: 92%"></span></div>
+        <p class="muted">You’ve attended 46 of 50 classes.</p>
+      </article>
+
+      <article class="stat-card">
+        <div class="card-heading">
+          <span class="icon orange">▤</span>
+          <span>Assignments</span>
+          <span class="trend">This term</span>
+        </div>
+        <div class="big-number">12<span class="out-of"> / 15</span></div>
+        <div class="progress-track"><span class="progress orange-fill" style="width: 80%"></span></div>
+        <p class="muted">3 assignments left to submit.</p>
+      </article>
+    </section>
+
+    <section class="content-grid">
+      <article class="panel courses">
+        <div class="panel-title">
+          <div>
+            <p class="eyebrow">YOUR CLASSES</p>
+            <h2>Course progress</h2>
+          </div>
+          <a href="#courses">View all →</a>
+        </div>
+
+        <div class="course-row">
+          <div class="course-icon blue">CS</div>
+          <div class="course-info">
+            <strong>Web Development</strong>
+            <small>Dr. Ananya Rao · 4 credits</small>
+          </div>
+          <div class="course-score">
+            <strong>9.1</strong><small>Grade</small>
+          </div>
+          <div class="course-progress">
+            <div class="progress-track"><span class="progress blue-fill" style="width: 76%"></span></div>
+            <small>76% complete</small>
+          </div>
+        </div>
+
+        <div class="course-row">
+          <div class="course-icon pink">MA</div>
+          <div class="course-info">
+            <strong>Applied Mathematics</strong>
+            <small>Prof. K. Sharma · 3 credits</small>
+          </div>
+          <div class="course-score">
+            <strong>8.4</strong><small>Grade</small>
+          </div>
+          <div class="course-progress">
+            <div class="progress-track"><span class="progress pink-fill" style="width: 61%"></span></div>
+            <small>61% complete</small>
+          </div>
+        </div>
+
+        <div class="course-row">
+          <div class="course-icon gold">DS</div>
+          <div class="course-info">
+            <strong>Data Structures</strong>
+            <small>Dr. R. Mehta · 4 credits</small>
+          </div>
+          <div class="course-score">
+            <strong>8.8</strong><small>Grade</small>
+          </div>
+          <div class="course-progress">
+            <div class="progress-track"><span class="progress gold-fill" style="width: 84%"></span></div>
+            <small>84% complete</small>
+          </div>
+        </div>
+      </article>
+
+      <aside class="panel side-panel">
+        <div class="panel-title">
+          <div>
+            <p class="eyebrow">COMING UP</p>
+            <h2>Next deadlines</h2>
+          </div>
+          <span class="calendar-icon">▦</span>
+        </div>
+
+        <div class="deadline">
+          <div class="date-box"><strong>18</strong><small>MAR</small></div>
+          <div><strong>React mini project</strong><small>Web Development</small></div>
+          <span class="tag urgent">Soon</span>
+        </div>
+
+        <div class="deadline">
+          <div class="date-box"><strong>21</strong><small>MAR</small></div>
+          <div><strong>Problem set 04</strong><small>Applied Mathematics</small></div>
+          <span class="tag">3 days</span>
+        </div>
+
+        <div class="deadline">
+          <div class="date-box"><strong>25</strong><small>MAR</small></div>
+          <div><strong>Lab record submission</strong><small>Data Structures</small></div>
+          <span class="tag">1 week</span>
+        </div>
+
+        <div class="tip">
+          <span>💡</span>
+          <p><strong>Study tip</strong><br>Small, regular study sessions help you remember more.</p>
+        </div>
+      </aside>
+    </section>
+
+    <footer>Made for learning · Student dashboard practice</footer>
+  </main>
+</body>
+</html>
